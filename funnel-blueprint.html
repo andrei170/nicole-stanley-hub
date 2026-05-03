@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Funnel Blueprint · For Nicole · AG1</title>
+<meta name="description" content="Funnel Blueprint - built for Nicole Stanley by AG1 Consulting.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Funnel Blueprint · For Nicole">
+<meta property="og:description" content="Part of the funnel audit + less-than-7-day install plan built for @arise.financial.coaching by AG1 Consulting.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script defer data-domain="andrei170.github.io" src="https://plausible.io/js/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-back"><span class="arrow">&larr;</span> Back to Hub</a>
+    <span class="nav-title">For Nicole · AG1</span>
+  </div>
+</nav>
+
+<article class="doc">
+  <header class="doc-header">
+    <span class="doc-tag">Architecture</span>
+    <h1>Funnel Architecture - Nicole Stanley</h1>
+  </header>
+
+  
+<p><strong>Architecture deliverable</strong> · Full funnel diagram, phase mapping, tech stack, integration points.</p>
+<hr />
+<h2>Funnel Diagram (top to bottom)</h2>
+<pre><code>ENTRY POINTS
+├── @arise.financial.coaching IG (8.9K) ─────────────┐
+├── National press · GMA / Time / Yahoo / ABC / BI ──┤
+├── Podcast guest catalog (10+ episodes) ────────────┤
+├── Steps To Success masterclass (live) ─────────────┤
+└── Cold ads (Phase 4) · Meta + YouTube ─────────────┘
+                              ↓
+                    LINKTREE / BIO ROUTER
+                              ↓
+              ┌──── GOAL ACCELERATOR STARTER KIT ──────┐
+              │     (Opt-in form · 4-question segment) │
+              │     Captures email + tags by tier      │
+              └────────────────────┬───────────────────┘
+                                   ↓
+                          ┌────────┴────────┐
+                          ↓                 ↓
+                  $150K+ tier          Under $150K
+                  (1:1 ready)          (Cohort pool)
+                          ↓                 ↓
+                  GOAL ACCELERATOR     8-TOUCH SEGMENTED NURTURE
+                  APPLICATION         (Welcome flow, 10 days)
+                  (Fillout)                  ↓
+                                    GOAL ACCELERATOR MENTORSHIP COHORT
+                                    ($1,997 standard / $2,997 with 30-min 1:1)
+                                              ↓
+                                   COHORT BUYER NURTURE
+                                   (Implementation accountability)
+                                              ↓
+                                   QUALIFIED 1:1 APPLICANT
+                                   (6-12 months downstream)
+                                              ↓
+                                   1:1 FINANCIAL GOAL ACCELERATOR
+                                   (existing application-only flagship)
+
+PARALLEL TRACK
+PRESS + PODCAST → arise.financial/featured + /listening
+                  (matched-copy capture pages)
+                  → Starter Kit opt-in → segmented nurture
+                  → cohort fill rate compounds quarterly
+</code></pre>
+<h2>Phase Mapping</h2>
+<table>
+<thead>
+<tr>
+<th>Asset</th>
+<th>Phase</th>
+<th>Owner</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Goal Accelerator Mentorship cohort landing page</td>
+<td>1</td>
+<td>AG1</td>
+<td>Webflow / custom HTML</td>
+</tr>
+<tr>
+<td>VSL hero asset (mentorship cohort)</td>
+<td>1</td>
+<td>AG1 + Nicole</td>
+<td>Wistia + Riverside</td>
+</tr>
+<tr>
+<td>Stripe + payment + email auto-trigger</td>
+<td>1</td>
+<td>AG1</td>
+<td>Stripe + Kit / Kajabi</td>
+</tr>
+<tr>
+<td>Goal Accelerator Starter Kit (lead magnet)</td>
+<td>1</td>
+<td>AG1</td>
+<td>Notion → PDF + Kit</td>
+</tr>
+<tr>
+<td>Pixel + GA4 + retargeting tags</td>
+<td>1</td>
+<td>AG1</td>
+<td>Meta Pixel + GA4 + GTM</td>
+</tr>
+<tr>
+<td>arise.financial/featured press capture page</td>
+<td>2</td>
+<td>AG1</td>
+<td>Squarespace section / sub-site</td>
+</tr>
+<tr>
+<td>arise.financial/listening podcast catalog page</td>
+<td>2</td>
+<td>AG1</td>
+<td>Squarespace section / sub-site</td>
+</tr>
+<tr>
+<td>8-touch segmented nurture sequence</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit (or Kajabi)</td>
+</tr>
+<tr>
+<td>Bio link router</td>
+<td>2</td>
+<td>AG1</td>
+<td>Linktree (Pro) or Beacons</td>
+</tr>
+<tr>
+<td>10-day welcome flow</td>
+<td>2</td>
+<td>AG1</td>
+<td>Kit / ConvertKit</td>
+</tr>
+<tr>
+<td>Photoshoot + B-roll</td>
+<td>3</td>
+<td>AG1 + photographer</td>
+<td>Local studio + on-site</td>
+</tr>
+<tr>
+<td>Hook bank + content calendar</td>
+<td>3</td>
+<td>AG1 + Nicole</td>
+<td>Notion + Frame.io</td>
+</tr>
+<tr>
+<td>Podcast catalog re-promote + new guest pitches</td>
+<td>3</td>
+<td>AG1 + Nicole</td>
+<td>Notion + cold-pitch sequence</td>
+</tr>
+<tr>
+<td>Meta + YouTube ads</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta Ads Manager + Google Ads</td>
+</tr>
+<tr>
+<td>Retargeting campaigns</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta + Google + GTM</td>
+</tr>
+<tr>
+<td>Lookalike audiences</td>
+<td>4</td>
+<td>AG1</td>
+<td>Meta CAPI + audience builder</td>
+</tr>
+</tbody>
+</table>
+<h2>Tech Stack (recommended, swappable)</h2>
+<ul>
+<li><strong>CMS / Course host:</strong> Kajabi (preferred · all-in-one) or Teachable</li>
+<li><strong>Landing pages:</strong> Webflow (control) or Squarespace section (matches existing brand)</li>
+<li><strong>Email:</strong> Kit / ConvertKit (preferred for coaching audiences) or Kajabi-native</li>
+<li><strong>Lead magnet delivery:</strong> Kit + Notion-to-PDF (no extra tool)</li>
+<li><strong>Application form:</strong> Fillout (existing Goal Accelerator stack)</li>
+<li><strong>Payment:</strong> Stripe (cohort) + Whop (1:1 invoicing if needed)</li>
+<li><strong>Video host:</strong> Wistia (cohort VSL) + YouTube (long-form + podcast embed) + Loom (1:1 follow-ups)</li>
+<li><strong>Analytics:</strong> GA4 + Meta Pixel + Microsoft Clarity (heatmaps)</li>
+<li><strong>CRM:</strong> GHL or Kit-native tags</li>
+<li><strong>Community / Cohort delivery:</strong> Skool (preferred · low overhead) or Circle</li>
+<li><strong>Scheduling:</strong> Calendly (default) or Cal.com</li>
+<li><strong>Project / build:</strong> Notion (handover-friendly) + Linear (engineering)</li>
+</ul>
+<h2>Integration Points</h2>
+<ol>
+<li>Starter Kit opt-in → Email · Kit fires segment tag on opt-in</li>
+<li>Email → Cohort · Kit triggers Kajabi enrolment on Stripe purchase webhook</li>
+<li>Cohort → 1:1 application · Cohort graduates routed to Fillout Goal Accelerator form on completion of week 8</li>
+<li>Press / Podcast capture pages → Email · same opt-in form, tagged by source</li>
+<li>All events → GA4 + Meta Pixel via GTM · captures full funnel attribution</li>
+<li>CRM → Email · GHL syncs with Kit so 1:1 conversations land in the same record</li>
+</ol>
+<h2>Owner Map</h2>
+<ul>
+<li><strong>Nicole:</strong> filming (cohort VSL + photoshoot day), weekly cohort Q&amp;A, podcast guest pitches, top-line decisions on copy + brand</li>
+<li><strong>AG1 (Andrei):</strong> everything else · landing page build, email writing, automation setup, content production cycles, ads management, weekly reporting</li>
+</ul>
+<h2>Failure Modes + Mitigations</h2>
+<ul>
+<li><strong>VSL filming delays</strong> → use existing Yo Quiero Dinero podcast footage as Phase 1 placeholder; replace with custom cohort VSL by end of Phase 1</li>
+<li><strong>Squarespace lock-in on /featured + /listening</strong> → ship those as Squarespace native sections first; migrate to Webflow only if speed becomes a blocker</li>
+<li><strong>1:1 Fillout form change resistance</strong> → keep the form intact; add the cohort graduate flag as a hidden tag, no UX change for existing applicants</li>
+<li><strong>Press feature copy variance</strong> → /featured page hosts one matched-copy block per major press feature; updates as new press lands</li>
+</ul>
+<h2>KPIs (90-day)</h2>
+<ul>
+<li>Phase 1 · Goal Accelerator Mentorship cohort landing live · 30+ buyers in first 30 days</li>
+<li>Phase 2 · 1,000+ Starter Kit opt-ins · 8-12% press-to-email conversion</li>
+<li>Phase 3 · 40+ short-form posts shipped · 6 new podcast guest spots booked</li>
+<li>Phase 4 · Meta CPL under $25 · ROAS 3x by week 12</li>
+<li>Year-1 floor target · $215-520K incremental on top of existing 1:1 + masterclass revenue</li>
+</ul>
+
+  <footer class="doc-footer">
+    <a href="index.html" class="doc-footer-link">Back to Hub</a>
+    <div class="doc-meta">Prepared 2026-05-03 &middot; Built for @arise.financial.coaching</div>
+  </footer>
+</article>
+
+</body>
+</html>
